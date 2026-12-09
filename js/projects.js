@@ -4,7 +4,7 @@ window.portfolioProjects = [
     title: 'StreamWith',
     category: '서비스 기획 · PM · 프론트엔드 개발',
     label: 'SERVICE PLANNING',
-    icon: 'collaboration',
+    logo: { src: 'assets/icons/streamwith.png', width: 48 },
     summary: '크리에이터와 영상 편집자가 협업 상대를 찾고 작업 조건을 조율하는 구인구직 플랫폼을 기획했습니다.',
     facts: '2025년 3월 시작 · PM, 서비스 기획, 프론트엔드 개발',
     problem: '크리에이터는 원하는 편집 스타일과 작업 조건을 설명해야 하고, 편집자는 제안만으로 일의 범위를 파악하기 어렵습니다. 두 사람이 서로에게 맞는 상대를 찾고 계약에 이르기까지 필요한 정보를 한곳에서 확인할 수 있도록 기획했습니다.',
@@ -40,7 +40,7 @@ window.portfolioProjects = [
     title: 'BLOCKTHON 2026',
     category: '해커톤 기획 및 운영 · 파트너십',
     label: 'EVENT OPERATIONS',
-    icon: 'event',
+    logo: { src: 'assets/icons/blockthon.png', width: 120 },
     summary: 'AI × Blockchain 해커톤을 기획하고, 스폰서와 외부 전문가를 연결해 행사를 운영했습니다.',
     problem: 'AI 개발자가 블록체인을 처음 접해도 아이디어를 직접 구현하고 발표할 기회가 필요했습니다. 기술 학습과 팀 개발, 심사를 하나의 행사로 연결했습니다.',
     process: [
