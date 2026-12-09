@@ -17,6 +17,8 @@
 
 GitHub Pages는 `hiroshi145009/portfolio` 저장소의 `main` 브랜치, `/(root)`에서 정적 파일을 제공합니다. 별도의 빌드 단계는 필요하지 않습니다.
 
+CSS·JavaScript·웹폰트 주소의 `?v=`에는 파일 내용의 SHA-256 앞 12자리를 사용합니다. 이 파일들을 수정할 때는 `index.html` 또는 `css/fonts.css`에 있는 해당 주소도 갱신하면 브라우저가 새 버전을 요청합니다.
+
 ## 표장 출처
 
 - 이름 옆 교표는 연세대학교의 표준 심벌입니다. [연세대학교 공식 UI 안내](https://www.yonsei.ac.kr/en_sc/1800/subview.do)
