@@ -1,0 +1,25 @@
+# Publish only maintained site files and reviewed assets.
+*
+!/.gitignore
+!/README.md
+!/index.html
+!/css/
+!/css/*.css
+!/js/
+!/js/*.js
+!/assets/
+!/assets/site-mark.svg
+!/assets/public/
+!/assets/public/profile.webp
+!/assets/public/blockblock-logo.png
+!/assets/public/toeic-score.png
+!/assets/public/streamwith-matching.webp
+!/assets/icons/
+!/assets/icons/*.svg
+!/assets/icons/*.png
+!/assets/icons/*LICENSE*.txt
+!/assets/fonts/
+!/assets/fonts/*.woff2
+!/assets/fonts/*.woff
+!/assets/fonts/*.ttf
+!/assets/fonts/*.txt

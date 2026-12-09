@@ -1,0 +1,90 @@
+.skills .skill-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.skill-grid .skill-wide {
+  grid-column: span 2;
+}
+
+.skills .skill-grid article {
+  padding: 20px;
+  min-width: 0;
+}
+
+.skills .skill-grid h3 {
+  font-size: 17px;
+  line-height: 1.35;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tool-list {
+  display: grid;
+  align-items: start;
+  gap: 13px 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-wide .tool-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tool-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.tool-list img {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.tool-list strong, .tool-list span {
+  display: block;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.tool-list strong {
+  font-size: 13px;
+}
+
+.tool-list span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  .skills .skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skill-grid article:first-child, .skill-grid .skill-wide {
+    grid-column: 1 / -1;
+  }
+
+  .skill-grid article:first-child .tool-list, .skill-wide .tool-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .skills .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills .skill-grid article {
+    padding: 16px;
+  }
+
+  .tool-list, .skill-wide .tool-list, .skill-grid article:first-child .tool-list {
+    grid-template-columns: repeat(auto-fit, minmax(min(152px, 100%), 1fr));
+  }
+}
