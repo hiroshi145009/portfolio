@@ -159,6 +159,7 @@ dialog.addEventListener('close', () => {
 const imageDialog = document.querySelector('#image-dialog');
 const expandedImage = imageDialog.querySelector('img');
 const imageCaption = imageDialog.querySelector('p');
+const fullImage = imageDialog.querySelector('.full-image');
 const closeImage = imageDialog.querySelector('.close-image');
 let imageTrigger;
 document.addEventListener('click', event => {
@@ -166,6 +167,7 @@ document.addEventListener('click', event => {
   if (!trigger || imageDialog.open) return;
   imageTrigger = trigger;
   const description = trigger.querySelector('img')?.alt || '이미지 확대 보기';
+  fullImage.href = trigger.dataset.zoom;
   expandedImage.src = trigger.dataset.zoom;
   expandedImage.alt = description;
   imageCaption.textContent = description;
@@ -176,6 +178,7 @@ closeImage.addEventListener('click', () => imageDialog.close());
 imageDialog.addEventListener('click', closeOnBackdrop);
 imageDialog.addEventListener('close', () => {
   expandedImage.removeAttribute('src');
+  fullImage.removeAttribute('href');
   imageTrigger?.focus({ preventScroll: true });
 });
 

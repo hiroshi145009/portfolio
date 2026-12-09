@@ -16,3 +16,8 @@
 프로젝트 루트에서 `python -m http.server 8000 --bind 127.0.0.1`을 실행하고 브라우저에서 `http://127.0.0.1:8000/`을 엽니다.
 
 GitHub Pages는 `hiroshi145009/portfolio` 저장소의 `main` 브랜치, `/(root)`에서 정적 파일을 제공합니다. 별도의 빌드 단계는 필요하지 않습니다.
+
+## 표장 출처
+
+- 이름 옆 교표는 연세대학교의 표준 심벌입니다. [연세대학교 공식 UI 안내](https://www.yonsei.ac.kr/en_sc/1800/subview.do)
+- 복무란의 패치는 미 육군 제35방공포병여단의 어깨 표장입니다. 미 육군 문장연구소가 디자인했으며 Orionist가 벡터화했습니다. [Wikimedia Commons 원본 및 공개 도메인 정보](https://commons.wikimedia.org/wiki/File:35ADABdeSSI.svg)

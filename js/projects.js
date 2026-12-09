@@ -25,6 +25,11 @@ window.portfolioProjects = [
     link: { label: '랜딩 페이지 저장소', url: 'https://github.com/hiroshi145009/streamwith-Landing' },
     assets: [{
       type: 'image',
+      label: '창업경진대회 폼보드 발췌 · 문제 정의, 앱 이용 흐름, 비즈니스 모델',
+      alt: 'StreamWith 창업경진대회 폼보드의 문제 정의, 솔루션, 앱 이용 흐름과 비즈니스 모델',
+      url: 'assets/public/streamwith-board.webp'
+    }, {
+      type: 'image',
       label: '랜딩 페이지에 소개한 AI 매칭 시작 화면',
       alt: 'StreamWith 랜딩 페이지의 AI 매칭 시작 안내 화면',
       url: 'assets/public/streamwith-matching.webp'
@@ -45,7 +50,12 @@ window.portfolioProjects = [
     work: ['운영팀은 Sui, Walrus, DSRV, Four Pillars 등과 협업해 총상금 180만 원 규모의 해커톤을 개최했습니다.'],
     learning: '파트너의 기술 세션과 심사위원의 역할을 프로그램에 배치하면서 외부 협업과 행사 운영을 함께 조율하는 경험을 쌓았습니다.',
     link: { label: '공식 웹사이트 방문', url: 'https://blockthon.com/' },
-    assets: []
+    assets: [{
+      type: 'image',
+      label: 'BLOCKTHON 2026 참가 안내 포스터',
+      alt: '블록블록이 주최한 AI·블록체인 해커톤의 주제와 일정을 담은 포스터',
+      url: 'assets/public/blockthon-poster.webp'
+    }]
   },
   {
     id: 'locked-in',
