@@ -4,6 +4,8 @@ const dialog = document.querySelector('#project-dialog');
 const detail = document.querySelector('#project-detail');
 const closeButton = dialog.querySelector('.close-dialog');
 const icons = {
+  collaboration: '<path d="M3 5h13v9H9l-4 3v-3H3z"/><path d="M19 9h2v10h-2v2l-4-2h-4v-2"/>',
+  event: '<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 11h16m-12 4h2m3 0h3"/>',
   layers: '<path d="m12 3 9 5-9 5-9-5 9-5zm-9 9 9 5 9-5m-18 4 9 5 9-5"/>',
   steps: '<path d="M4 20h16M6 16v-3m6 3V9m6 7V5M5 9l5-3 4 1 5-4"/>',
   robot: '<rect x="5" y="8" width="14" height="10" rx="2"/><path d="M12 8V4m-3 9h.01m6 0h.01M8 18v2m8-2v2M3 12v3m18-3v3"/>',
@@ -31,18 +33,11 @@ function resourceLink(project) {
 
 projects.forEach((project, index) => {
   const card = node('article', '', 'project-card');
+  card.id = project.id;
   const head = node('div', '', 'project-card-head');
   const number = String(index + 1).padStart(2, '0');
   head.append(node('span', `${number} / ${project.label}`));
-  if (project.logo) {
-    const logo = node('img', '', 'project-logo');
-    logo.src = project.logo.src;
-    logo.width = project.logo.width;
-    logo.alt = `${project.title} 로고`;
-    head.append(logo);
-  } else {
-    head.insertAdjacentHTML('beforeend', `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${icons[project.icon]}</svg>`);
-  }
+  head.insertAdjacentHTML('beforeend', `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${icons[project.icon]}</svg>`);
   const content = node('div', '', 'project-content');
   const open = node('button', '상세 보기', 'project-open');
   open.type = 'button';
@@ -176,7 +171,9 @@ document.addEventListener('click', event => {
   fullImage.href = trigger.dataset.zoom;
   expandedImage.src = trigger.dataset.zoom;
   expandedImage.alt = description;
-  imageCaption.textContent = description;
+  const caption = trigger.dataset.caption ?? description;
+  imageCaption.textContent = caption;
+  imageCaption.hidden = !caption;
   imageDialog.showModal();
   closeImage.focus();
 });

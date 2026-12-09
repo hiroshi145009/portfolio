@@ -4,7 +4,7 @@ window.portfolioProjects = [
     title: 'StreamWith',
     category: '서비스 기획 · PM · 프론트엔드 개발',
     label: 'SERVICE PLANNING',
-    logo: { src: 'assets/icons/streamwith.png', width: 48 },
+    icon: 'collaboration',
     summary: '크리에이터와 영상 편집자가 협업 상대를 찾고 작업 조건을 조율하는 구인구직 플랫폼을 기획했습니다.',
     facts: '2025년 3월 시작 · PM, 서비스 기획, 프론트엔드 개발',
     problem: '크리에이터는 원하는 편집 스타일과 작업 조건을 설명해야 하고, 편집자는 제안만으로 일의 범위를 파악하기 어렵습니다. 두 사람이 서로에게 맞는 상대를 찾고 계약에 이르기까지 필요한 정보를 한곳에서 확인할 수 있도록 기획했습니다.',
@@ -40,7 +40,7 @@ window.portfolioProjects = [
     title: 'BLOCKTHON 2026',
     category: '해커톤 기획 및 운영 · 파트너십',
     label: 'EVENT OPERATIONS',
-    logo: { src: 'assets/icons/blockthon.png', width: 120 },
+    icon: 'event',
     summary: 'AI × Blockchain 해커톤을 기획하고, 스폰서와 외부 전문가를 연결해 행사를 운영했습니다.',
     problem: 'AI 개발자가 블록체인을 처음 접해도 아이디어를 직접 구현하고 발표할 기회가 필요했습니다. 기술 학습과 팀 개발, 심사를 하나의 행사로 연결했습니다.',
     process: [
@@ -70,6 +70,29 @@ window.portfolioProjects = [
     work: ['팀은 목표 달성과 보상을 결합한 블록체인 기반 챌린지 서비스를 개발하고 프로젝트 발표 자료를 제작했습니다.'],
     learning: '사용자가 읽을 수 있는 상태 정보로 보상 구조를 표현하는 방법을 익혔습니다. 개발 과정에서 AI 에이전트와 Walrus의 분산형 데이터 저장 방식도 학습했습니다.',
     link: { label: '프로젝트 발표 자료', url: 'https://github.com/hiroshi145009/locked-in-deck' },
+    assets: []
+  },
+  {
+    id: 'tradenyang',
+    title: 'TradeNyang (매매냥이)',
+    category: 'AI 에이전트 · MCP 서버 · 대시보드 개발',
+    label: 'AI AGENT DEVELOPMENT',
+    icon: 'steps',
+    summary: 'HSKSwap에서 AI 에이전트의 예측 성과에 따라 거래 한도를 조정하는 프로젝트입니다. MCP 서버와 한국어 대시보드 개발을 맡았습니다.',
+    facts: 'HSK Chain Horizon Hackathon · AI Agent Trading 트랙',
+    problem: '같은 토큰을 같은 수량만큼 바꿔도 유동성 풀마다 수수료와 예상 수령량이 다릅니다. 사용자가 지갑을 연결하기 전에 견적을 비교하고, 에이전트가 거래를 보류한 이유도 확인할 수 있도록 했습니다.',
+    process: [
+      'HashKey 메인넷의 같은 블록에서 여러 풀의 교환 견적을 조회해 예상 수령량과 가격 충격을 비교했습니다.',
+      'MCP 서버를 통해 Claude와 Codex에서 조회 기능을 호출하도록 연결했습니다. 지갑별 인증을 거친 거래 초안에는 잔액, 허용 수량, 견적 유효 시간을 확인하는 절차를 뒀습니다.'
+    ],
+    role: ['매매냥이 서버와 한국어 대시보드 개발을 맡았습니다. 대시보드에는 풀 검색과 견적 조회, 금고 상태와 과거 예측 기록을 살펴보는 화면을 구현했습니다.'],
+    work: [
+      '팀은 분석 도구와 공정(Gongjeong) 금고를 연결했습니다. 팀원이 개발한 금고는 에이전트의 가격 예측을 기준선과 비교해 거래 한도를 조정합니다.',
+      '서버에서 만드는 거래 초안은 지갑 서명 전에 종료됩니다. 해커톤 제출 시점에 금고는 로컬 체인과 메인넷 포크에서 검증했고, 실제 메인넷 배포는 후속 단계로 남겼습니다.'
+    ],
+    resultTitle: '팀 결과물과 검증 범위',
+    learning: '실제 풀을 조회해 유동성과 거래 규모에 따라 견적이 달라지는 것을 확인했습니다. 예상 수령량과 함께 조회 블록을 표시해 사용자가 견적의 기준 시점을 알 수 있게 했습니다.',
+    link: { label: 'GitHub 저장소', url: 'https://github.com/hiroshi145009/tradenyang' },
     assets: []
   },
   {
